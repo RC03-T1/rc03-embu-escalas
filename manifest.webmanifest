@@ -1,0 +1,17 @@
+{
+  "id": "/",
+  "name": "Mercado Livre RC03 Embu - Escalas",
+  "short_name": "RC03 Escalas",
+  "description": "Consulta das escalas de trabalho A a F da operação Mercado Livre RC03 Embu.",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3f5f9",
+  "theme_color": "#ffe600",
+  "icons": [
+    {"src":"icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"}
+  ]
+}
